@@ -1,3 +1,5 @@
+E' la classica calcolatrice nota a tutti.
+ 
 ## Come funziona: 
 
 * Operatore è posto tra due operandi;
