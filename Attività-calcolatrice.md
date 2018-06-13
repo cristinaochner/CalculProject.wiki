@@ -1,3 +1,5 @@
+## Strutturata in :
+
 * Due campi testuali: 
       * Il primo visualizza l’espressione inserita dall’utente,
       * Il secondo visualizza il risultato dell'espressione.
