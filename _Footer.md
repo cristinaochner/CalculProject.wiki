@@ -1,3 +1,3 @@
 [[Home | Home ]]
-[[License | ../blob/master/LICENSE]]
+[[License | ..\blob/master\LICENSE]]
 [[Home | Home ]]
